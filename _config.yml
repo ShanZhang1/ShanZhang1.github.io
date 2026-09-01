@@ -24,6 +24,7 @@ author:
   avatar           : "profile_chopped.jpg"
   hover_avatar     : "profile-hover.png"
   name             : "Shan Zhang"
+  name_image       : "name-4A3626.png"
   pronouns         : "she/her/hers"
   bio              : 'Ph.D. Candidate at the University of Florida, Educational Technology; NSF AI Institute for Innovative Intelligent Technologies for Education (<a href="https://invite.illinois.edu/" target="_blank" rel="noopener noreferrer">INVITE</a>); <a href="https://cseveryonecenter.org/" target="_blank" rel="noopener noreferrer">CS Everyone Center</a>; <a href="https://www.viablelab.org/" target="_blank" rel="noopener noreferrer">Viable Lab</a>; Human-Centered AI and Multimodal Learning Analytics Researcher'
   location         : "Gainesville, FL"

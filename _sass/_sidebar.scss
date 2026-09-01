@@ -176,6 +176,14 @@
   }
 }
 
+.author__name-image {
+  display: block;
+  width: 60%;
+  max-width: 105px; // 60% of the avatar's 175px max-width
+  height: auto;
+  margin: 4px 0;
+}
+
 .author__pronouns {
   margin: 0;
 

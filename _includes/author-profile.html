@@ -31,6 +31,7 @@
 
   <div class="author__content">
     <h3 class="author__name">{{ author.name }}</h3>
+    {% if author.name_image %}<img src="{{ author.name_image | prepend: "/images/" | prepend: base_path }}" alt="{{ author.name }}" class="author__name-image">{% endif %}
     {% if author.pronouns %}<p class="author__pronouns">{{ author.pronouns }}</p>{% endif %}
     {% if author.bio %}<p class="author__bio">{{ author.bio }}</p>{% endif %}
   </div>
