@@ -22,6 +22,7 @@
     @include prefix(0.5 of 12);
     @include suffix(2 of 12);
     padding-left: 2em; // extra breathing room so content doesn't crowd the fixed sidebar
+    padding-right: 2em; // most pages have no right-rail TOC, so don't leave the reserved suffix column blank
   }
 
   .page__inner-wrap {
