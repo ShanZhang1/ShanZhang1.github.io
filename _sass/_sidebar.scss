@@ -98,6 +98,37 @@
       border: 1px solid $border-color;
     }
   }
+
+  .avatar-swap {
+    position: relative;
+    display: inline-block;
+
+    img {
+      max-width: 175px;
+      border-radius: 50%;
+      transition: opacity 0.25s ease-in-out;
+
+      @include breakpoint($large) {
+        padding: 5px;
+        border: 1px solid $border-color;
+      }
+    }
+
+    .avatar-hover {
+      position: absolute;
+      top: 0;
+      left: 0;
+      opacity: 0;
+    }
+
+    &:hover .avatar-default {
+      opacity: 0;
+    }
+
+    &:hover .avatar-hover {
+      opacity: 1;
+    }
+  }
 }
 
 .author__content {
