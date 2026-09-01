@@ -34,6 +34,27 @@ body { margin: 0; }
   background: $darker-gray;
 }
 
+/* Scrollbars */
+
+html {
+  scrollbar-color: $scrollbar-color transparent; // Firefox
+  scrollbar-width: thin;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: $scrollbar-color;
+  border-radius: 6px;
+}
+
 /* Display HTML5 elements in IE6-9 and FF3 */
 
 article,
