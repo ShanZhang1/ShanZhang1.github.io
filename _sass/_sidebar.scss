@@ -14,12 +14,12 @@
   margin-bottom: 1em;
 
   @media screen and (min-width: $sidebar-screen-min-width) {
-    height: 100vh;
+    position: fixed;
+    top: $masthead-height;          // pin explicitly so height:100% below is exact,
+    height: calc(100vh - #{$masthead-height}); // not pushed off-screen by static-position offsets
     overflow-y: auto;               // scrolls with the mouse wheel while hovered...
     scrollbar-width: none;          // ...but the scrollbar itself stays hidden (Firefox)
     -ms-overflow-style: none;       // (legacy Edge/IE)
-    position: fixed;
-    padding-top: $masthead-height;
 
     &::-webkit-scrollbar {
       display: none;                // (Chrome/Safari/Edge)
