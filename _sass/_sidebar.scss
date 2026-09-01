@@ -98,6 +98,37 @@
       border: 1px solid $border-color;
     }
   }
+
+  .avatar-swap {
+    position: relative;
+    display: inline-block;
+
+    img {
+      max-width: 175px;
+      border-radius: 50%;
+      transition: opacity 0.25s ease-in-out;
+
+      @include breakpoint($large) {
+        padding: 5px;
+        border: 1px solid $border-color;
+      }
+    }
+
+    .avatar-hover {
+      position: absolute;
+      top: 0;
+      left: 0;
+      opacity: 0;
+    }
+
+    &:hover .avatar-default {
+      opacity: 0;
+    }
+
+    &:hover .avatar-hover {
+      opacity: 1;
+    }
+  }
 }
 
 .author__content {
@@ -190,7 +221,7 @@
   list-style-type: none;
   border: 1px solid $border-color;
   border-radius: $border-radius;
-  background: #fff;
+  background: $panel-background-color;
   z-index: -1;
   box-shadow: 0 0 10px rgba(#000, 0.25);
   cursor: default;
@@ -231,7 +262,7 @@
     width: 0;
     border-style: solid;
     border-width: 0 10px 10px;
-    border-color: #fff transparent;
+    border-color: $panel-background-color transparent;
     z-index: 1;
 
     @include breakpoint($large) {

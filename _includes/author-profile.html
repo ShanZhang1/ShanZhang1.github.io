@@ -7,10 +7,25 @@
 <div itemscope itemtype="http://schema.org/Person">
 
   <div class="author__avatar">
+    {% if author.hover_avatar %}
+    <div class="avatar-swap">
+      {% if author.avatar contains "://" %}
+        <img src="{{ author.avatar }}" alt="{{ author.name }}" class="avatar-default">
+      {% else %}
+        <img src="{{ author.avatar | prepend: "/images/" | prepend: base_path }}" alt="{{ author.name }}" class="avatar-default">
+      {% endif %}
+      {% if author.hover_avatar contains "://" %}
+        <img src="{{ author.hover_avatar }}" alt="{{ author.name }}" class="avatar-hover">
+      {% else %}
+        <img src="{{ author.hover_avatar | prepend: "/images/" | prepend: base_path }}" alt="{{ author.name }}" class="avatar-hover">
+      {% endif %}
+    </div>
+    {% else %}
     {% if author.avatar contains "://" %}
     	<img src="{{ author.avatar }}" alt="{{ author.name }}">
     {% else %}
     	<img src="{{ author.avatar | prepend: "/images/" | prepend: base_path }}" class="author__avatar" alt="{{ author.name }}">
+    {% endif %}
     {% endif %}
   </div>
 
