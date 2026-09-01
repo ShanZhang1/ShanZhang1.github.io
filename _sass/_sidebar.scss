@@ -29,6 +29,9 @@
 
   @include breakpoint($large) {
     @include span(2 of 12);
+    // span()'s %-width resolves against the viewport, not #main, once position:fixed kicks in above —
+    // clamp it to what it should be relative to #main's own capped width so it can't outgrow the gutter .page reserves for it
+    width: calc(min(100vw, #{$large}) * #{$sidebar-column-fraction});
     opacity: 1;
     -webkit-transition: opacity 0.2s ease-in-out;
             transition: opacity 0.2s ease-in-out;
@@ -39,7 +42,7 @@
   }
 
   @include breakpoint($x-large) {
-    max-width: $sidebar-link-max-width;
+    width: calc(min(100vw, #{$content-max-width}) * #{$sidebar-column-fraction});
     padding-right: 0;
   }
 

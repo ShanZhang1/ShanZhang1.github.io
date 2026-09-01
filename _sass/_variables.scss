@@ -47,7 +47,11 @@ $masthead-height            : 50px;
 
 /* Sidebar properties */
 $sidebar-screen-min-width   : 1024px;
-$sidebar-link-max-width     : 250px;
+
+/* the % width span(2 of 12) outputs under the current susy config (12 cols, 1/4 gutters, output float) —
+   needed as a plain number because .sidebar is position:fixed, which makes a plain %-width resolve against
+   the viewport instead of #main, so we clamp it to #main's own capped width via calc() instead (see _sidebar.scss) */
+$sidebar-column-fraction    : 0.152542372881;
 
 
 
