@@ -25,7 +25,7 @@
   }
 
   @include breakpoint($x-large) {
-    max-width: $x-large;
+    max-width: $content-max-width;
   }
 
   ol {
@@ -190,25 +190,21 @@
   }
 
   button {
-    position: absolute;
-    height: 2.5rem;
-    right: 0;
-    padding: 0 0.5rem;
-    border: 0;
-    outline: none;
-    background-color: $primary-color;
-    color: #fff;
-    cursor: pointer;
-    z-index: 100;
+    /* nav links are always shown inline — the collapse toggle is never needed */
+    display: none !important;
   }
 
   .visible-links {
     display: flex;
     align-items: center;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
 
     li {
       display: block;
       vertical-align: middle;
+      white-space: nowrap;
 
       &:first-child {
         font-weight: bold;

@@ -21,15 +21,15 @@ repository               : "ShanZhang1/ShanZhang1.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.jpg"
+  avatar           : "profile_chopped.jpg"
   hover_avatar     : "profile-hover.png"
   name             : "Shan Zhang"
-  pronouns         : "she/her/hers"  
+  pronouns         : "she/her/hers"
   bio              : 'Ph.D. Candidate at the University of Florida, Educational Technology; NSF AI Institute for Innovative Intelligent Technologies for Education (<a href="https://invite.illinois.edu/" target="_blank" rel="noopener noreferrer">INVITE</a>); <a href="https://cseveryonecenter.org/" target="_blank" rel="noopener noreferrer">CS Everyone Center</a>; <a href="https://www.viablelab.org/" target="_blank" rel="noopener noreferrer">Viable Lab</a>; Human-Centered AI and Multimodal Learning Analytics Researcher'
   location         : "Gainesville, FL"
   employer         : "University of Florida"
   uri              : # URL
-  email            : "zhangshan@ufl.edu" 
+  email            : "zhangshan@ufl.edu"
 
   # Academic websites
   arxiv            : # URL - Update with the correct link to your profile
@@ -37,7 +37,7 @@ author:
   impactstory      : # URL
   orcid            : "https://orcid.org/0009-0003-3532-0661"
   semantic         : # URL
-  pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
+  pubmed           : # URL
   researchgate     : "https://www.researchgate.net/profile/Shan-Zhang-68"
   scopus           : # URL
 
@@ -46,11 +46,11 @@ author:
   codepen          : # Username
   dribbble         : # Username
   github           : "ShanZhang1"
-  kaggle           : # Username  
-  stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
+  kaggle           : # Username
+  stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")
 
   # Social media
-  bluesky          : "bsky.app" # Replace this with you Bluesky username
+  bluesky          : # Username
   facebook         : # Username
   flickr           : # Username
   foursquare       : # Username
