@@ -154,4 +154,13 @@
   &--small {
     font-size: $type-size-7;
   }
+
+  /* pill-shaped button, no underline/bold, extra space above */
+
+  &--paper {
+    margin-top: 0.5em;
+    font-weight: normal;
+    text-decoration: none;
+    border-radius: 999px;
+  }
 }
