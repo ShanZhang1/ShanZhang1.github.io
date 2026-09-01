@@ -29,7 +29,7 @@ $(document).ready(function () {
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(email).then(
         function () {
-          showToast("邮箱地址已复制到剪贴板：" + email);
+          showToast("Email address copied to clipboard: " + email);
         },
         function () {
           legacyCopy(email);
@@ -57,8 +57,8 @@ $(document).ready(function () {
 
     showToast(
       copied
-        ? "邮箱地址已复制到剪贴板：" + email
-        : "无法自动复制，邮箱地址为：" + email
+        ? "Email address copied to clipboard: " + email
+        : "Could not copy automatically. Email address: " + email
     );
   }
 
