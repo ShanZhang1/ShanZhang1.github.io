@@ -12,9 +12,7 @@
   animation-delay: 0.35s;
 
   @include breakpoint($x-large) {
-    max-width: $content-max-width;
-    padding-left: clamp(1em, 5vw, 4em);
-    padding-right: clamp(1em, 5vw, 4em);
+    max-width: $content-max-width; // caps and centers (margin: auto from container) so wide screens get equal whitespace on both sides
   }
 }
 

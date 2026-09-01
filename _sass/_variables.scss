@@ -131,8 +131,8 @@ $medium-wide                : 900px !default;
 $large                      : 925px !default;
 $x-large                    : 1280px !default;
 
-/* widened 90% (was $x-large, 1280px) so wide screens don't leave a large empty gap next to the content */
-$content-max-width          : 2432px !default;
+/* capped so the content block centers with equal whitespace on both sides on wide screens */
+$content-max-width          : 1600px !default;
 
 /*
    Grid
