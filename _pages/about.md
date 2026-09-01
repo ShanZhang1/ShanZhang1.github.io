@@ -11,11 +11,11 @@ I am a Ph.D. candidate in Curriculum and Instruction, specializing in Educationa
 
 At the University of Florida, I conduct research with the NSF-funded AI Institute for Innovative Intelligent Technologies for Education (INVITE), the CS Everyone Center, and the VIABLE Lab. I have also completed two research internships at Educational Testing Service, where I developed and evaluated AI-supported approaches to educational assessment and teacher-facing score reporting systems. I earned my M.Ed. in Human Development and Psychology from Harvard University and my B.S. in Education from the University of Oregon.
 
-**Recent Updates**
+# Recent Updates
 
 I plan to graduate in Spring 2027 and am currently on the job market.
 
-**What I Do**
+# What I Do
 
 My research examines how AI can be integrated into education in ways that are effective, responsible, and grounded in how students learn. My overarching goal is to create AI-enhanced learning and assessment experiences that help diverse learners develop knowledge, AI literacy, persistence, collaboration skills, and the ability to engage critically with AI.
 

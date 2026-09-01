@@ -26,12 +26,12 @@ body { margin: 0; }
 
 ::-moz-selection {
   color: $panel-background-color;
-  background: $primary-color;
+  background: $darker-gray;
 }
 
 ::selection {
   color: $panel-background-color;
-  background: $primary-color;
+  background: $darker-gray;
 }
 
 /* Display HTML5 elements in IE6-9 and FF3 */

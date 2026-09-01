@@ -246,6 +246,14 @@
             -ms-transform: scaleX(1);
                 transform: scaleX(1); /* reveal*/
       }
+
+      /* the current page's link keeps a solid accent-color underline */
+      &.current:before {
+        background: $primary-color;
+        -webkit-transform: scaleX(1);
+            -ms-transform: scaleX(1);
+                transform: scaleX(1);
+      }
     }
   }
 
