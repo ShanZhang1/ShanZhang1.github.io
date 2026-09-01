@@ -10,7 +10,7 @@
   }
 
   @include breakpoint($large) {
-    @include span(9 of 12 last);
+    @include span(10 of 12 last);
     @include prefix(0.5 of 12);
   }
 
@@ -90,18 +90,6 @@
    ========================================================================== */
 
 .list__item {
-  @include breakpoint($medium) {
-    padding-right: $right-sidebar-width-narrow;
-  }
-
-  @include breakpoint($large) {
-    padding-right: $right-sidebar-width;
-  }
-
-  @include breakpoint($x-large) {
-    padding-right: $right-sidebar-width-wide;
-  }
-
   .page__meta {
     margin: 0 0 4px;
   }
