@@ -17,6 +17,7 @@
     position: fixed;
     top: $masthead-height;          // pin explicitly so height:100% below is exact,
     height: calc(100vh - #{$masthead-height}); // not pushed off-screen by static-position offsets
+    padding-top: 20px;              // breathing room between masthead and avatar
     overflow-y: auto;               // scrolls with the mouse wheel while hovered...
     scrollbar-width: none;          // ...but the scrollbar itself stays hidden (Firefox)
     -ms-overflow-style: none;       // (legacy Edge/IE)
