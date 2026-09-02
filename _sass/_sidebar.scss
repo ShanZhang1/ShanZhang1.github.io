@@ -105,9 +105,9 @@
 
   img {
     max-width: 175px;
-    aspect-ratio: 1 / 1;
+    aspect-ratio: 4 / 5;
     object-fit: cover;
-    border-radius: 50%;
+    border-radius: $border-radius;
 
     @include breakpoint($large) {
       padding: 5px;
@@ -119,8 +119,8 @@
     position: relative;
     width: 100%;
     max-width: 175px;
-    aspect-ratio: 1 / 1;
-    border-radius: 50%;
+    aspect-ratio: 4 / 5;
+    border-radius: $border-radius;
     overflow: hidden;
     box-sizing: border-box;
 
