@@ -207,10 +207,6 @@
       white-space: nowrap;
 
       &:first-child {
-        font-weight: bold;
-        text-wrap: wrap;
-        margin-right: auto;
-
         a {
           margin-left: 0;
         }
@@ -220,6 +216,17 @@
         a {
           margin-right: 0;
         }
+      }
+    }
+
+    .masthead__menu-item--lg {
+      order: 0;
+      font-weight: bold;
+      text-wrap: wrap;
+      margin-right: auto;
+
+      a {
+        margin-left: 0;
       }
     }
 
