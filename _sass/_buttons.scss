@@ -160,7 +160,7 @@
   &--paper {
     margin-top: 0.5em;
     font-weight: normal;
-    text-decoration: none;
+    text-decoration: none !important;
     border-radius: 999px;
   }
 }

@@ -43,7 +43,7 @@
         {% elsif post.collection == 'publications' %}
           {% if post.citation %}
             <p>{{ post.citation }}
-            {% if post.paperurl %}<br /><a href="{{ post.paperurl }}" class="btn btn--small btn--paper">Download Paper</a>{% endif %}
+            {% if post.paperurl %}<br /><a href="{{ post.paperurl }}" class="btn btn--small btn--paper" target="_blank" rel="noopener noreferrer">Download Paper</a>{% endif %}
             {% if post.slidesurl %}<br /><a href="{{ post.slidesurl }}">Download Slides</a>{% endif %}
             </p>
           {% endif %}
