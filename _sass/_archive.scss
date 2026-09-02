@@ -49,6 +49,11 @@
   a + a {
     opacity: 0.5;
   }
+
+  &--no-link {
+    color: $text-color !important;
+    text-decoration: none !important;
+  }
 }
 
 /* remove border*/
