@@ -96,9 +96,10 @@
 .author__avatar {
   display: table-cell;
   vertical-align: top;
-  width: 36px;
-  // set width only, for non-square avatars
-  // height: 36px;
+  // full-size portrait sitting beside the name while the sidebar is still a table row.
+  // set width only, for non-square avatars - height follows from the 4/5 aspect-ratio below.
+  // table layout shrinks this on its own under ~375px, so it never forces a sideways scroll.
+  width: 175px;
 
   @include breakpoint($large) {
     display: block;
