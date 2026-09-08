@@ -6,7 +6,10 @@ author_profile: true
 ---
 
 {% if site.author.googlescholar %}
-  <div class="wordwrap">For the latest publications, please see my <a href="{{site.author.googlescholar}}" target="_blank" rel="noopener noreferrer">Google Scholar page</a>.</div>
+  <div class="wordwrap">
+    <p>For the latest publications, please see:</p>
+    <a href="{{site.author.googlescholar}}" class="btn btn--scholar" target="_blank" rel="noopener noreferrer"><i class="ai ai-google-scholar" aria-hidden="true"></i>Google Scholar Page</a>
+  </div>
 {% endif %}
 
 {% include base_path %}
@@ -15,6 +18,7 @@ author_profile: true
 {% if site.publication_category %}
   {% for category in site.publication_category  %}
     {% assign title_shown = false %}
+    {% assign pub_index = 0 %}
     {% for post in site.publications reversed %}
       {% if post.category != category[0] %}
         {% continue %}
@@ -23,7 +27,9 @@ author_profile: true
         <h2>{{ category[1].title }}</h2><hr />
         {% assign title_shown = true %}
       {% endunless %}
-      {% include archive-single.html %}
+      {% assign pub_index = pub_index | plus: 1 %}
+      {% assign pub_label = category[1].prefix | append: pub_index %}
+      {% include archive-single.html pub_label=pub_label %}
     {% endfor %}
   {% endfor %}
 {% else %}

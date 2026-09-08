@@ -26,7 +26,7 @@ author:
   name             : "Shan Zhang"
   name_image       : "name-4A3626.png"
   pronouns         : "she/her/hers"
-  bio              : 'Ph.D. Candidate at the University of Florida, Educational Technology; NSF AI Institute for Innovative Intelligent Technologies for Education (<a href="https://invite.illinois.edu/" target="_blank" rel="noopener noreferrer">INVITE</a>); <a href="https://cseveryonecenter.org/" target="_blank" rel="noopener noreferrer">CS Everyone Center</a>; <a href="https://www.viablelab.org/" target="_blank" rel="noopener noreferrer">Viable Lab</a>; Human-Centered AI and Multimodal Learning Analytics Researcher'
+  bio              : # blank - the affiliations now live as links in the About Me intro
   location         : "Gainesville, FL"
   employer         : "University of Florida"
   uri              : # URL
@@ -80,20 +80,28 @@ author:
 publication_category:
   manuscripts:
     title: 'Journal Articles'
+    prefix: 'J'
   conference-full:
     title: 'Conference Proceedings (Full Papers)'
+    prefix: 'CF'
   conference-short:
     title: 'Conference Proceedings (Short & Work-in-Progress Papers)'
+    prefix: 'CS'
   posters:
     title: 'Poster Publications'
+    prefix: 'P'
   abstracts:
     title: 'Abstract Publications'
+    prefix: 'A'
   doctoral-consortium:
     title: 'Doctoral Consortium'
+    prefix: 'D'
   books:
     title: 'Book Chapters'
+    prefix: 'B'
   edited-proceedings:
     title: 'Edited Proceedings'
+    prefix: 'E'
 
 # Site Settings
 teaser                   :  # filename of teaser fallback teaser image placed in /images/, .e.g. "500x300.png"

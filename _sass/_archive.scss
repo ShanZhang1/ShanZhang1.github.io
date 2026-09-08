@@ -56,6 +56,17 @@
   }
 }
 
+/* small ordinal marker before a publication title, e.g. J1, CF2 */
+.archive__item-number {
+  display: inline-block;
+  margin-right: 0.4em;
+  color: $primary-color;
+  font-family: $sans-serif;
+  font-size: 0.75em;
+  font-weight: bold;
+  vertical-align: 0.1em;
+}
+
 /* remove border*/
 .page__content {
 

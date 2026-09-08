@@ -8,14 +8,14 @@ main:
   - title: "About Me"
     url: /
 
-  - title: "Research Projects"
-    url: /portfolio/
-
   - title: "Publications"
     url: /publications/
+
+  - title: "Research Projects"
+    url: /portfolio/
 
   - title: "CV"
     url: /files/Zhang_CV_0828.pdf
 
-  - title: "Email to Contact Me"
+  - title: "Contact Me"
     url: mailto:zhangshan@ufl.edu

@@ -19,7 +19,10 @@
     height: calc(100vh - #{$masthead-height}); // not pushed off-screen by static-position offsets
     padding-top: 20px;              // breathing room between masthead and avatar
     overflow-y: auto;               // scrolls with the mouse wheel while hovered...
-    scrollbar-width: none;          // ...but the scrollbar itself stays hidden (Firefox)
+    overflow-x: hidden;             // ...vertically only - never drifts sideways on drag
+    overscroll-behavior: contain;   // and doesn't chain its scroll to the page
+    touch-action: pan-y pinch-zoom; // touch drags pan up-down only (zoom still allowed)
+    scrollbar-width: none;          // the scrollbar itself stays hidden (Firefox)
     -ms-overflow-style: none;       // (legacy Edge/IE)
 
     &::-webkit-scrollbar {
@@ -108,11 +111,6 @@
     aspect-ratio: 4 / 5;
     object-fit: cover;
     border-radius: $border-radius;
-
-    @include breakpoint($large) {
-      padding: 5px;
-      border: 1px solid $border-color;
-    }
   }
 
   .avatar-swap {
@@ -123,11 +121,6 @@
     border-radius: $border-radius;
     overflow: hidden;
     box-sizing: border-box;
-
-    @include breakpoint($large) {
-      padding: 5px;
-      border: 1px solid $border-color;
-    }
 
     img {
       position: absolute;
