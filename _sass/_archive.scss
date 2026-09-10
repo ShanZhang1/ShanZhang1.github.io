@@ -56,15 +56,39 @@
   }
 }
 
-/* small ordinal marker before a publication title, e.g. J1, CF2 */
+/* Numbered publications: the J1 / CF2 badge sits in a fixed left gutter,
+   so every line of text on the right stays in its own column. */
+$pub-number-width: 2.5rem;
+$pub-number-gap: 0.9rem;
+
+.archive__item--numbered {
+  /* indent the citation, buttons and excerpt to match the title column */
+  > *:not(.archive__item-title) {
+    padding-left: $pub-number-width + $pub-number-gap;
+  }
+}
+
+.archive__item-title--numbered {
+  display: flex;
+  align-items: baseline;
+}
+
 .archive__item-number {
-  display: inline-block;
-  margin-right: 0.4em;
-  color: $primary-color;
+  box-sizing: border-box;
+  flex: 0 0 $pub-number-width;
+  width: $pub-number-width;
+  margin-right: $pub-number-gap;
+  padding: 0.3rem 0;
+  color: #fff !important;
   font-family: $sans-serif;
-  font-size: 0.75em;
+  font-size: 0.8rem;
   font-weight: bold;
-  vertical-align: 0.1em;
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  text-align: center;
+  background-color: mix(#000, $primary-color, 30%);
+  border-radius: $border-radius;
+  box-shadow: 0 2px 5px rgba(#000, 0.3);
 }
 
 /* remove border*/
