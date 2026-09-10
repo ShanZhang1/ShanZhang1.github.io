@@ -5,7 +5,6 @@
 .masthead {
   position: fixed;
   background: $panel-background-color;
-  border-bottom: 1px solid $border-color;
   height: $masthead-height;
   top: 0;
   width: 100%;
@@ -16,11 +15,27 @@
           animation-delay: 0.15s;
   z-index: 20;
 
+  /* the divider between the masthead and the page.
+     drawn as an overlay rather than a border-bottom so the nav's own
+     background - which can spill past the fixed masthead height - can
+     never paint over the middle of it */
+  &::after {
+    content: "";
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 1px;
+    background: $border-color;
+    z-index: 11; /* above .masthead__inner-wrap nav */
+  }
+
   &__inner-wrap {
     @include clearfix;
     box-sizing: border-box;
     width: 100%;
-    padding: 0.5em 1em 0.5em;
+    height: 100%;
+    padding: 0 1em;
     font-family: $sans-serif-narrow;
 
     nav {
@@ -34,6 +49,7 @@
 }
 
 .masthead__menu {
+  height: 100%;
 
   ul {
     margin: 0;

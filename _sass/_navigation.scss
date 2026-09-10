@@ -175,6 +175,7 @@
 .greedy-nav {
   position: relative;
   min-width: 250px;
+  height: 100%;
   background: $panel-background-color;
 
   a {
@@ -197,6 +198,7 @@
   .visible-links {
     display: flex;
     align-items: center;
+    height: 100%;
     flex-wrap: nowrap;
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
