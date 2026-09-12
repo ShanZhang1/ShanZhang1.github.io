@@ -86,7 +86,7 @@ $pub-number-gap: 0.9rem;
   line-height: 1.2;
   letter-spacing: 0.02em;
   text-align: center;
-  background-color: mix(#000, $primary-color, 30%);
+  background-color: $primary-color; // same as the .btn paper link below
   border-radius: $border-radius;
   box-shadow: 0 2px 5px rgba(#000, 0.3);
 }
