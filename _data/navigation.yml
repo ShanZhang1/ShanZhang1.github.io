@@ -14,8 +14,8 @@ main:
   - title: "Research Projects"
     url: /portfolio/
 
-  - title: "CV"
-    url: /files/Zhang_CV_0828.pdf
+  #- title: "CV"
+  #  url: /files/Zhang_CV_0828.pdf
 
   - title: "Contact Me"
     url: mailto:zhangshan@ufl.edu
